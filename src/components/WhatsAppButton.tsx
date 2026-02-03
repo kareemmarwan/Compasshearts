@@ -16,8 +16,8 @@ export function WhatsAppButton({ location, className = "", variant = 'primary' }
       userAgent: navigator.userAgent
     });
 
-    const phoneNumber = "972595260216";
-    const message = encodeURIComponent('مرحبًا، أود شراء كتاب "مشاريع صغيرة برأس مال قليل". ممكن تزويدي بتفاصيل السعر وطريقة الشراء؟ شكرًا!');
+    const phoneNumber = "+970598385763";
+    const message = encodeURIComponent('مرحبًا، أود شراء هذا الكتاب الإرشادي الإنساني التربوي، الذي يعالج تشوّه العلاقات وضياع المشاعر والجراح العاطفية، ويقدّم الوعي بدل اللوم، والهداية بدل الصراع. ممكن تزويدي بتفاصيل السعر وطريقة الشراء؟ شكرًا!');
 
     window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
   };

@@ -1,78 +1,67 @@
+
 import { WhatsAppButton } from "./WhatsAppButton";
-// import { Twitter, Instagram, Linkedin, Mail } from "lucide-react";
-import { Twitter, Instagram, Linkedin, Mail, Facebook } from "lucide-react";
+import { Facebook, Twitter, Instagram, Linkedin, Mail } from "lucide-react";
 
 export function Footer() {
   return (
-    <footer dir="rtl" className="bg-secondary pt-20 pb-10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+    <footer dir="rtl" className="pt-20 pb-10 bg-secondary">
+      <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-12 mb-16 md:grid-cols-2 lg:grid-cols-4">
 
           {/* شعار ومقدمة */}
-          <div className="col-span-1 lg:col-span-2 text-right">
-            <h3 className="font-display text-2xl font-bold text-primary mb-6">
-              مشاريع صغيرة <span className="text-accent"> برأس مال قليل</span>
+          <div className="col-span-1 text-right lg:col-span-2">
+            <h3 className="mb-6 text-2xl font-bold font-display text-primary">
+              كتاب <span className="text-accent">بوصلة القلوب</span>
             </h3>
-            <p className="text-muted-foreground mb-8 max-w-md leading-relaxed">
-              تمكين الشباب وأصحاب الدخل المحدود من بدء مشاريع واقعية وقابلة للتنفيذ برأس مال من 100 إلى 500 دولار، من خلال خطوات عملية وخطة واضحة تساعدك على تحقيق أول دخل خلال 30 يومًا.            </p>
-           <div className="flex flex-row gap-4">
-  {/* <a
-    href="#"
-    className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-  >
-    <Twitter className="w-5 h-5" />
-  </a>
-  <a
-    href="#"
-    className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-  >
-    <Instagram className="w-5 h-5" />
-  </a>
-  <a
-    href="#"
-    className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-  >
-    <Linkedin className="w-5 h-5" />
-  </a>
-  <a
-    href="#"
-    className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-  >
-    <Mail className="w-5 h-5" />
-  </a> */}
-  {/* أيقونة فيسبوك */}
-  <a
-    href="https://www.facebook.com/ecidec?mibextid=wwXIfr&rdid=PFfcCFbxT2C8gQYq"
-    className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-  >
-    <Facebook className="w-5 h-5" />
-  </a>
-</div>
-
+            <p className="max-w-md mb-8 leading-relaxed text-muted-foreground">
+              دليلك الإرشادي لتحسين علاقاتك وفهم مشاعرك والتواصل بوعي. يقدم الكتاب استراتيجيات عملية للتعامل مع التحديات العاطفية والاجتماعية خطوة بخطوة، لتعيش حياة متوازنة وسعيدة.
+            </p>
+            
+            <div className="flex flex-row gap-4">
+              <a
+                href="#"
+                className="flex items-center justify-center w-10 h-10 transition-colors bg-white border rounded-full border-border text-muted-foreground hover:text-primary hover:border-primary"
+              >
+                <Facebook className="w-5 h-5" />
+              </a>
+              <a
+                href="#"
+                className="flex items-center justify-center w-10 h-10 transition-colors bg-white border rounded-full border-border text-muted-foreground hover:text-primary hover:border-primary"
+              >
+                <Instagram className="w-5 h-5" />
+              </a>
+              <a
+                href="#"
+                className="flex items-center justify-center w-10 h-10 transition-colors bg-white border rounded-full border-border text-muted-foreground hover:text-primary hover:border-primary"
+              >
+                <Twitter className="w-5 h-5" />
+              </a>
+            </div>
           </div>
 
           {/* روابط سريعة */}
           <div className="text-right">
-            <h4 className="font-bold text-primary mb-6" style={{ fontFamily: 'Cairo, sans-serif' }}>روابط سريعة</h4>
+            <h4 className="mb-6 font-bold text-primary" style={{ fontFamily: 'Cairo, sans-serif' }}>روابط سريعة</h4>
             <ul className="space-y-4">
-              <li><a href="#features" className="text-muted-foreground hover:text-primary transition-colors">الفصول</a></li>
-              <li><a href="#testimonials" className="text-muted-foreground hover:text-primary transition-colors">آراء المستخدمين</a></li>
-              <li><a href="#faq" className="text-muted-foreground hover:text-primary transition-colors">الأسئلة الشائعة</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">سياسة الخصوصية</a></li>
+              <li><a href="#hero" className="transition-colors text-muted-foreground hover:text-primary">الصفحة الرئيسية</a></li>
+              <li><a href="#features" className="transition-colors text-muted-foreground hover:text-primary">الفصول</a></li>
+              <li><a href="#testimonials" className="transition-colors text-muted-foreground hover:text-primary">آراء القراء</a></li>
+              <li><a href="#faq" className="transition-colors text-muted-foreground hover:text-primary">الأسئلة الشائعة</a></li>
+              <li><a href="#" className="transition-colors text-muted-foreground hover:text-primary">سياسة الخصوصية</a></li>
             </ul>
           </div>
 
           {/* احصل على الكتاب */}
           <div className="text-right">
-            <h4 className="font-bold text-primary mb-6" style={{ fontFamily: 'Cairo, sans-serif' }}>احصل على الكتاب</h4>
-            <p className="text-sm text-muted-foreground mb-4">ابدأ رحلتك نحو مشروعك الأول الآن</p>
+            <h4 className="mb-6 font-bold text-primary" style={{ fontFamily: 'Cairo, sans-serif' }}>احصل على الكتاب</h4>
+            <p className="mb-4 text-sm text-muted-foreground">ابدأ رحلتك نحو فهم ذاتك وتحسين علاقاتك الآن</p>
             <WhatsAppButton location="footer" variant="outline" className="w-full" />
           </div>
         </div>
 
         {/* تذييل أسفل الصفحة */}
-        <div className="border-t border-primary/10 pt-8 flex flex-col flex justify-between items-center text-sm text-muted-foreground text-right">
-          <p>© 2026 مشاريع صغيرة برأس مال قليل. جميع الحقوق محفوظة.</p>
+        <div className="flex flex-col items-center justify-between pt-8 text-sm text-right border-t border-primary/10 text-muted-foreground">
+          <p>© 2026 كتاب بوصلة القلوب. جميع الحقوق محفوظة.</p>
         </div>
       </div>
     </footer>

@@ -1,107 +1,75 @@
+
+
 import { motion } from "framer-motion";
-// import { Palette, Layout, Type, Smartphone, Zap, Award } from "lucide-react";
 import {
   Lightbulb,     // فكرة
-  DollarSign,    // رأس مال / مال
-  Tag,           // تسعير
-  CalendarDays,  // خطة زمنية
-  Megaphone,     // تسويق
-  AlertTriangle  // أخطاء
+  DollarSign,    
+  Tag,           
+  CalendarDays,  
+  Megaphone,     
+  AlertTriangle  
 } from "lucide-react";
 
-// const features = [
-//   {
-//     icon: Palette,
-//     title: " كيف تختار فكرة مشروع مناسبة لك ",
-//     description:
-//       "تتعلم طريقة اختيار فكرة مشروع تناسب إمكانياتك الحالية ووقتك وخبرتك، مع معايير واضحة تساعدك على تجنب الأفكار الخاطئة والتركيز على مشروع قابل للتنفيذ والربح."
-//   },
-//   {
-//     icon: Layout,
-//     title: "مشاريع مجرّبة برأس مال 100–500$",
-//     description:
-//       "ستتعرف على نماذج مشاريع حقيقية تم تنفيذها برأس مال بسيط، مع شرح كيفية البدء خطوة بخطوة واستغلال الميزانية المحدودة لتحقيق نتائج فعلية."
-//   },
-//   {
-//     icon: Type,
-//     title: "كيفية التسعير دون خسارة.",
-//     description:
-//       "شرح عملي لكيفية تحديد سعر المنتج أو الخدمة بشكل يضمن لك الربح دون المبالغة أو الخسارة، مع أمثلة تساعدك على اتخاذ قرار تسعير ذكي."
-//   },
-//   {
-//     icon: Smartphone,
-//     title: " خطة 30 يوم عملية للربح",
-//     description:
-//       "خطة واضحة لمدة 30 يومًا توضح لك ما يجب فعله يومًا بيوم للبدء في تحقيق أول دخل، دون تعقيد أو خطوات غير ضرورية."
-//   },
-//   {
-//     icon: Zap,
-//     title: " أدوات تسويق بسيطة بدون إعلانات مدفوعة",
-//     description:
-//       "تعرف على أدوات وأساليب تسويق مجانية وبسيطة تساعدك على الوصول إلى العملاء وبناء أول قاعدة جمهور دون الحاجة لدفع أموال على الإعلانات."
-//   },
-//   {
-//     icon: Award,
-//     title: " أخطاء قاتلة يجب تجنبها منذ اليوم الأول",
-//     description:
-//       "ستتعلم أهم الأخطاء الشائعة التي يقع فيها المبتدئون وكيفية تجنبها من البداية، مما يوفر عليك الوقت والمال ويزيد فرص نجاح مشروعك."
-//   }
-// ];
 const features = [
   {
     icon: Lightbulb,
-    title: " كيف تختار فكرة مشروع مناسبة لك ",
+    title: "إعادة ضبط علاقتك مع الله",
     description:
-      "تتعلم طريقة اختيار فكرة مشروع تناسب إمكانياتك الحالية ووقتك وخبرتك، مع معايير واضحة تساعدك على تجنب الأفكار الخاطئة والتركيز على مشروع قابل للتنفيذ والربح."
+      "تعلم كيف تعيد توجيه قلبك نحو الله، تزيد من وعيك الروحي وتستعيد السلام الداخلي."
   },
   {
-    icon: Lightbulb, title: "مشاريع مجرّبة برأس مال 100–500$",
+    icon: Lightbulb,
+    title: "فهم نفسك ومشاعرك",
     description:
-      "ستتعرف على نماذج مشاريع حقيقية تم تنفيذها برأس مال بسيط، مع شرح كيفية البدء خطوة بخطوة واستغلال الميزانية المحدودة لتحقيق نتائج فعلية."
+      "اكتشف نفسك بشكل أعمق، وتعلم إدارة المشاعر والجراح العاطفية بشكل صحي وواعي."
   },
   {
-    icon: Lightbulb, title: "كيفية التسعير دون خسارة.",
+    icon: Lightbulb,
+    title: "تعزيز العلاقة مع شريك الحياة",
     description:
-      "شرح عملي لكيفية تحديد سعر المنتج أو الخدمة بشكل يضمن لك الربح دون المبالغة أو الخسارة، مع أمثلة تساعدك على اتخاذ قرار تسعير ذكي."
+      "استراتيجيات عملية لتحسين التفاهم والحب والتواصل مع شريك حياتك، وبناء علاقة متينة ومستقرة."
   },
   {
-    icon: Lightbulb, title: " خطة 30 يوم عملية للربح",
+    icon: Lightbulb,
+    title: "العلاقات الأسرية المتوازنة",
     description:
-      "خطة واضحة لمدة 30 يومًا توضح لك ما يجب فعله يومًا بيوم للبدء في تحقيق أول دخل، دون تعقيد أو خطوات غير ضرورية."
+      "طرق لإصلاح وتعزيز العلاقة مع أفراد الأسرة، وتجاوز الخلافات والمشاكل بروح إيجابية."
   },
   {
-    icon: Lightbulb, title: " أدوات تسويق بسيطة بدون إعلانات مدفوعة",
+    icon: Lightbulb,
+    title: "التواصل الصحي في المجتمع",
     description:
-      "تعرف على أدوات وأساليب تسويق مجانية وبسيطة تساعدك على الوصول إلى العملاء وبناء أول قاعدة جمهور دون الحاجة لدفع أموال على الإعلانات."
+      "تعلم كيف تتفاعل مع المحيطين بك بطريقة واعية وبناءة، وتحافظ على علاقات اجتماعية صحية."
   },
   {
-    icon: Lightbulb, title: " أخطاء قاتلة يجب تجنبها منذ اليوم الأول",
+    icon: Lightbulb,
+    title: "تجنب الصراعات والجراح العاطفية",
     description:
-      "ستتعلم أهم الأخطاء الشائعة التي يقع فيها المبتدئون وكيفية تجنبها من البداية، مما يوفر عليك الوقت والمال ويزيد فرص نجاح مشروعك."
+      "إرشادات لتجنب سوء الفهم والخلافات المؤذية، وتحويل التوتر إلى وعي وحلول فعّالة."
   }
 ];
-
 
 export function Features() {
   return (
     <section
       id="features"
-      dir="rtl" // اتجاه عربي
-      className="py-24 bg-secondary/50 relative overflow-hidden"
+      dir="rtl"
+      className="relative py-24 overflow-hidden bg-secondary/50"
     >
       {/* Decorative blobs */}
       <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-white/40 rounded-full blur-3xl -translate-y-1/2 -translate-x-1/2" />
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-3xl translate-y-1/2 translate-x-1/2" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="relative z-10 px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
         {/* العنوان */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="max-w-3xl mx-auto mb-16 text-center">
           <motion.span
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-accent font-bold tracking-wider text-sm mb-4 block"
+            className="block mb-4 text-sm font-bold tracking-wider text-accent"
           >
+            ماذا ستتعلم في كتاب بوصلة القلوب
           </motion.span>
 
           <motion.h2
@@ -109,38 +77,9 @@ export function Features() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-4xl md:text-5xl font-display font-bold text-primary mb-6"
+            className="mb-6 text-4xl font-bold md:text-5xl font-display text-primary"
           >
-            هل تحلم بمشروعك الخاص لكن رأس المال يقف في طريقك؟          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="text-lg text-muted-foreground"
-          >
-            هذا الكتاب صُمم خصيصًا لك إذا كنت طالبًا أو في بداية طريقك، تمتلك دخلًا محدودًا، تبحث عن مشروع واقعي قابل للتنفيذ، وتريد البدء فورًا بدون تعقيد أو مخاطرة عالية.
-          </motion.p>
-        </div>
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <motion.span
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-accent font-bold tracking-wider text-sm mb-4 block"
-          >
-            ماذا ستتعلم في الكتاب
-          </motion.span>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="text-4xl md:text-5xl font-display font-bold text-primary mb-6"
-          >
-            {/* كل ما تحتاجه لتصبح مسوقًا محترفًا */}
+            خطوات عملية لإعادة توجيه قلبك وعلاقاتك
           </motion.h2>
 
           <motion.p
@@ -150,12 +89,12 @@ export function Features() {
             transition={{ delay: 0.2 }}
             className="text-lg text-muted-foreground"
           >
-            {/* دليل شامل يحتوي على استراتيجيات تسويقية مجربة، نصائح عملية، وأمثلة واقعية لزيادة المبيعات وتحقيق النجاح الرقمي. */}
+            دليل شامل يحتوي على إرشادات تربوية وإنسانية تساعدك على فهم نفسك، تحسين علاقاتك، وتجنب الجراح العاطفية.
           </motion.p>
         </div>
 
         {/* الكروت */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, index) => (
             <motion.div
               key={index}
@@ -163,17 +102,17 @@ export function Features() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-white p-8 rounded-2xl shadow-sm border border-border/50 hover:shadow-xl hover:border-accent/30 transition-all duration-300 group text-right"
+              className="p-8 text-right transition-all duration-300 bg-white border shadow-sm rounded-2xl border-border/50 hover:shadow-xl hover:border-accent/30 group"
             >
-              <div className="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
-                <feature.icon className="w-6 h-6 text-primary group-hover:text-white transition-colors" />
+              <div className="flex items-center justify-center w-12 h-12 mb-6 transition-colors duration-300 bg-primary/5 rounded-xl group-hover:bg-primary group-hover:text-white">
+                <feature.icon className="w-6 h-6 transition-colors text-primary group-hover:text-white" />
               </div>
 
-              <h3 className="text-xl font-display font-bold text-primary mb-3">
+              <h3 className="mb-3 text-xl font-bold font-display text-primary">
                 {feature.title}
               </h3>
 
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="leading-relaxed text-muted-foreground">
                 {feature.description}
               </p>
             </motion.div>

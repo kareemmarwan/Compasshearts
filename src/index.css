@@ -39,7 +39,7 @@
 
 @layer base {
   body {
-    @apply bg-background text-foreground antialiased selection:bg-accent/20 selection:text-primary;
+    @apply antialiased bg-background text-foreground selection:bg-accent/20 selection:text-primary;
     font-family: var(--font-body);
   }
 
@@ -50,7 +50,7 @@
   h5,
   h6 {
     font-family: var(--font-display);
-    @apply tracking-tight font-medium;
+    @apply font-medium tracking-tight;
   }
 }
 
