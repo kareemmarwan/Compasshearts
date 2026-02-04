@@ -110,7 +110,7 @@ export default function Home() {
 
             >
              
-              <img src="\book.png" sizes='' style={{ height: 500 }} />
+              <img src="\books.jpeg" sizes='' style={{ height: 500 }} />
             </motion.div>
           </div>
         </div>
